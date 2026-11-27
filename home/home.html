@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/home.css">
     <link rel="shortcut icon" href="../img/icon.png" type="image/x-icon">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
@@ -30,16 +31,13 @@
 
         <a href="perfil.html" class="avatar" aria-label="Perfil"><img src="../img/perfil-de-usuario.png" alt=""></a>
     </nav>
-
+</header>
     <div class="hero">
         <div class="hero-texto">
             <h1>Conhecimento ao seu alcance, em qualquer lugar.</h1>
             <p>Livros, áudio, vídeo e imagens da mediateca num só lugar.</p>
 
-            <form class="busca" id="formBusca" role="search">
-                <input type="search" id="busca" placeholder="Pesquisar por título, autor ou tema" aria-label="Pesquisar na mediateca" autocomplete="off">
-                <button type="submit">Pesquisar</button>
-            </form>
+           
 
             <div class="filtros" role="group" aria-label="Filtrar por tipo">
                 <button type="button" class="etiqueta todos ativa" data-filtro="todos" aria-pressed="true">Todos</button>
@@ -49,23 +47,10 @@
                 <button type="button" class="etiqueta imagens" data-filtro="imagens" aria-pressed="false"><i class="ti ti-photo"></i>Imagens</button>
             </div>
         </div>
-
-        <div class="estante" aria-hidden="true">
-            <div class="lombadas">
-                <span style="height:200px;background:#0a1128"><img src="../img/lombo4.png
-                    " alt="" width="50px" height="201px"></span>
-                <span style="height:250px;background:#0a1128"><img src="../img/lombo2.png" width="50px" height="252px" alt=""></span>
-                <span style="height:170px;background:#0a1128"><img src="../img/lombo3.png" width="50px" height="172px" alt=""></span>
-                <span style="height:220px;background:#0a1128"><img src="../img/lombo4.png" width="50px" height="220px" alt=""></span>
-                <span style="height:280px;background:#0a1128"><img src="../img/lombo5.png" width="50px" height="282px" alt=""></span>
-                <span style="height:190px;background:#0a1128"><img src="../img/lombo6.png" width="50px" height="192px" alt=""></span>
-                <span style="height:240px;background:#0a1128"><img src="../img/lombo1.png" width="50px" height="242px" alt=""></span>
-                <span style="height:180px;background:#0a1128"><img src="../img/lombo2.png" width="50px" height="182px" alt=""></span>
-            </div>
-            <div class="prateleira"></div>
+          
         </div>
     </div>
-</header>
+
 
 <main class="conteudo">
 
@@ -132,56 +117,106 @@
         </div>
 
         <div class="grelha" id="grelha">
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 1]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#B45309; background-image: url('../img/imgDeLivros/10.jpeg'); background-size: cover; width: 200px;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 1]</strong><span>[Autor]</span>
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 1]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/imgDeLivros/jj.jpg);"><span class="etiqueta livros">Livro</span>
+                      <div class="cartao-info">
+                        <strong>Jujutsu Kaisen</strong><span>Gege Akutami</span>
+                        <p>Um jovem que entra em contato com o sobrenatural e se torna um lutador contra forças maléficas.</p>
+                     </div>
+                    </div>
+                    <i class="fa-solid fa-thumbs-up fa-flip-horizontal fa-xl"></i>
+                </a>
+            </div>
+            <div class="avaliacao">
+                
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 2]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/imgDeLivros/11.jpeg);"><span class="etiqueta livros">Livro</span>
+                        <div class="cartao-info">
+                        <strong>[Título 2]</strong><span>[Autor]</span>
+                    </div>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="audio" data-titulo="[Título 3]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/podcast.png);"><span class="etiqueta audio">Áudio</span>
+                        <div class="cartao-info">
+                        <strong>[Título 3]</strong><span>[Autor]</span>
+                    </div></div>
+                
+                </a>
+            </div>
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="video" data-titulo="[Título 4]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/videoAula.png);"><span class="etiqueta video">Vídeo</span>
+                        <div class="cartao-info">
+                        <strong>[Título 4]</strong><span>[Autor]</span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="imagens" data-titulo="[Título 5]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/sobreImagem.png);"><span class="etiqueta imagens">Imagens</span>
+                        <div class="cartao-info">
+                    <strong>[Título 5]</strong><span>[Autor]</span>
+                </div>
+            </div>
+                </a>
+            </div>    
+
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 6]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/imgDeLivros/jj.jpg);"><span class="etiqueta livros">Livro</span>
+                        <div class="cartao-info">
+                        <strong>[Título 6]</strong><span>[Autor]</span>
+                    </div>  
+            </div>   
             </a>
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 2]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#B45309;background-image: url(../img/imgDeLivros/11.jpeg);
-                background-position: center; background-size: cover; width: 200px;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 2]</strong><span>[Autor]</span>
+            </div>
+
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 7]" data-autor="[Autor]">
+                    <div class="capa" style=" background-image: url(../img/imgDeLivros/)"><span class="etiqueta livros">Livro</span>
+                         <div class="cartao-info">
+                        <strong>[Título 7]</strong><span>[Autor]</span>
+                        </div>
+                     </div>     
             </a>
-            <a href="#" class="cartao" data-tipo="audio" data-titulo="[Título 3]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#0D9488; background-image: url(../img/podcast.png);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta audio">Áudio</span></div>
-                <strong>[Título 3]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="video" data-titulo="[Título 4]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#7C3AED; background-image: url(../img/videoAula.png);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta video">Vídeo</span></div>
-                <strong>[Título 4]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="imagens" data-titulo="[Título 5]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#F59E0B; background-image: url(../img/sobreImagem.png);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta imagens">Imagens</span></div>
-                <strong>[Título 5]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 6]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#1E3A8A; background-image: url(../img/imgDeLivros/jj.jpg);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 6]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 7]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#1E3A8A; background-image: url(../img/imgDeLivros/);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 7]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 8]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#1E3A8A; background-image: url(../img/imgDeLivros/);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 8]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 9]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#1E3A8A; background-image: url(../img/imgDeLivros/);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 9]</strong><span>[Autor]</span>
-            </a>
-            <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 10]" data-autor="[Autor]">
-                <div class="capa" style="--capa:#1E3A8A; background-image: url(../img/imgDeLivros/);
-                background-repeat: no-repeat; background-position: center; background-size: cover;"><span class="etiqueta livros">Livro</span></div>
-                <strong>[Título 10]</strong><span>[Autor]</span>
-            </a>
-        </div>
+            </div>
+
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 8]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/imgDeLivros/);"><span class="etiqueta livros">Livro</span>
+                        <div class="cartao-info">
+                            <strong>[Título 8]</strong><span>[Autor]</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 9]" data-autor="[Autor]">
+                    <div class="capa" style="background-image: url(../img/imgDeLivros/);"><span class="etiqueta livros">Livro</span>
+                        <div class="cartao-info">
+                            <strong>[Título 9]</strong><span>[Autor]</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="avaliacao">
+                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 10]" data-autor="[Autor]">
+                    <div class="capa" style=" background-image: url(../img/imgDeLivros/);"><span class="etiqueta livros">Livro</span>
+                        <div class="cartao-info">
+                            <strong>[Título 10]</strong><span>[Autor]</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>    
 
         <p class="vazio" id="vazio" hidden>Nenhum resultado encontrado. Tente outra palavra ou escolha outro tipo.</p>
     </section>
@@ -199,6 +234,6 @@
     </div>
 </footer>
 
-<script src="js/home.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

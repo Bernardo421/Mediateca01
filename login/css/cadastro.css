@@ -1,15 +1,11 @@
-/* Acrescenta ao estilo.css, sem alterar o login */
-
-/* Painel direito pode rolar quando o formulário é alto */
 .secao2 {
     overflow-y: auto;
     padding: 30px 0;
 }
 .secao2 > .login-container {
-    margin: auto;            /* centra e nunca corta o topo */
+    margin: auto;            
 }
 
-/* Dois campos lado a lado  */
 .linha {
     display: flex;
     gap: 16px;
@@ -34,7 +30,6 @@
     color: var(--color-boton-hover);
 }
 
-/* select com o mesmo aspeto dos inputs */
 .input-container select {
     margin: 10px auto;
     width: 400px;
@@ -54,7 +49,7 @@
     box-shadow: 0 0 10px 3px #0d6bf89f;
 }
 
-/* Campos de data e select: o label fica sempre em cima */
+
 .input-container.fixo label {
     top: 15%;
     font-size: 0.8em;
@@ -65,7 +60,7 @@
     padding-top: 18px;
 }
 
-/* Botão: dá um pouco de ar acima */
+
 #form-cadastro button,
 .login-container form button {
     margin-top: 6px;
@@ -80,13 +75,13 @@
     overflow-wrap: anywhere;
 }
 
-/* Link "Voltar" e "Iniciar sessão" */
+
 .cadastrar a:hover,
 .link-esqueci:hover {
     text-decoration: underline;
 }
 
-/* Telas pequenas: a secção da ilustração some e o formulário ocupa tudo */
+
 @media (max-width: 900px) {
     body { flex-direction: column; }
     .secao1 { display: none; }

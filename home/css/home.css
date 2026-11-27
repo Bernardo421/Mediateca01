@@ -54,7 +54,10 @@ button.etiqueta.ativa { border-color: currentColor; }
 .topo {
     background-color: var(--color-primario);
     color: var(--color-texto);
-    padding: 0 64px 72px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
     
 }
 .menu {
@@ -113,84 +116,31 @@ button.etiqueta.ativa { border-color: currentColor; }
 
 /* ---------- Hero ---------- */
 .hero {
-    max-width: 1312px;
-    margin: 48px auto 0;
     display: flex;
-    align-items: center;
-    gap: 64px;
-    background-image:linear-gradient(to top,var(--color-primario), url(../../img/bbibb.jpg) ) ;
-    background-repeat: no-repeat;
-    background-size: cover;
+    height: 50vh;
+    background: linear-gradient(to top,var(--color-primario),transparent 150%),url('../../img/bbibb.jpg')center/cover no-repeat;
     background-position: center;
-    background-attachment: scroll;
+    background-attachment: fixed; 
 }
-.hero-texto { flex: 1; min-width: 0; }
+.hero-texto {
+    margin: 10px; 
+    flex: 1; 
+    min-width: 0; 
+    
+}
 .hero h1 {
+    margin: 10px;
+    width: 50vw;
     font-size: 56px;
     line-height: 1.1;
     color: var(--color-texto);
 }
 .hero p {
-    margin: 20px 0 32px;
+    margin: 10px;
     font-size: 20px;
     line-height: 1.5;
     color: var(--color-fundo);
     max-width: 520px;
-}
-.busca {
-    display: flex;
-    gap: 12px;
-    max-width: 560px;
-}
-.busca input {
-    flex: 1;
-    min-width: 0;
-    height: 56px;
-    border: none;
-    border-radius: 10px;
-    padding: 0 18px;
-    font-size: 18px;
-}
-.busca button {
-    height: 56px;
-    padding: 0 28px;
-    border: none;
-    border-radius: 10px;
-    background: var(--color-destaque);
-    color: var(--color-primario);
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-.busca button:hover { background: #fbbf24; }
-.filtros {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-top: 24px;
-}
-
-/* estante decorativa */
-.estante { flex: 1; min-width: 0; max-width: 520px; }
-.lombadas {
-    display: flex;
-    align-items: flex-end;
-    gap: 10px;
-    height: 300px;
-    padding: 0 12px;
-}
-.lombadas span {
-    flex: 1;
-    max-width: 48px;
-    border-radius: 5px;
-    transition: transform 0.25s ease;
-}
-.lombadas span:hover { transform: translateY(-8px); }
-.prateleira {
-    height: 10px;
-    border-radius: 5px;
-    background: var(--color-secundario);
 }
 
 /* ---------- Conteúdo ---------- */
@@ -278,11 +228,28 @@ button.etiqueta.ativa { border-color: currentColor; }
 .cartao[hidden] { display: none; }
 .capa {
     position: relative;
+    display: flex;
     aspect-ratio: 3 / 4;
     border-radius: 10px;
-    background: var(--capa);
+    background: var(--color-primario) center/cover no-repeat ;
+    color: var(--color-texto);
+    align-items: flex-end;
     transition: transform 0.25s ease;
 }
+.capa p{
+    padding: 5px;
+    color:var(--color-fundo)
+}
+.capa .cartao-info {
+    display: none;
+    padding: 12px;
+    background: linear-gradient(to top, var(--color-primario), transparent 120%);
+    width: 100%;
+    border-radius: 0 0 10px 10px;
+    transition: all 3s ease;
+}
+
+
 .cartao:hover .capa { transform: translateY(-6px); }
 .capa .etiqueta {
     position: absolute;
@@ -301,6 +268,15 @@ button.etiqueta.ativa { border-color: currentColor; }
     color: var(--color-cinza);
     text-align: center;
 }
+.avaliacao{
+    background-color: white;
+    height: 200px;
+    border-radius: 10px;
+}
+.avaliacao:hover .cartao-info { display: block; }
+.avaliacao:hover{height: 320px;}
+
+
 .vazio[hidden] { display: none; }
 
 /* ---------- Rodapé ---------- */

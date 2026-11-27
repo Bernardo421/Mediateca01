@@ -8,33 +8,44 @@
     <link rel="stylesheet" href="../css/pDeAdimin.css">
 </head>
 <body>
-    <header>
+    <header class="topo">
         <img src="../../img/logob.png" alt="logo">
+         <nav class="menu" aria-label="Principal">
+        <div class="menu-links" id="menuLinks">
+            <div class="menu-tipos">
+                <a href="#novidades" data-filtro="livros">Painel</a>
+                <a href="#novidades" data-filtro="audio">Espaço cultural</a>
+                <a href="#novidades" data-filtro="video">Referências</a>
+                <a href="#novidades" data-filtro="imagens">Acervos</a>
+                <a href="#novidades" data-filtro="imagens">Utilizador</a>
+                <a href="#novidades" data-filtro="imagens">Relatórios</a>
+            </div>
+        </div>
+
+        
+    </nav>
     </header>
     <main>
+        <div class="compoInform">
+            <h1>Painel de adiministração</h1>
+            <p>Acompanhe os números da mediateca e faça a gestão do site principal.</p>
+        </div>
         <section class="section1">
-            <nav>
-                <a href="#inicio">Inicio</a>
-                <a href="#livros">Livros</a>
-                <a href="#videos">Videos</a>
-                <a href="#audios">Audio</a>
-                <a href="#algo">Imagens</a>
-            </nav>
-            <div id="inicio"  class="aba">
-                <p>Aba inicial</p>
+            <div class="contar">
+                Numero de acervos
+                <p>1.200</p>
             </div>
-            <div id="livros" class="aba">
-
-                <p>Aba de livros</p>
+            <div class="contar">
+                Numero de utilizadores
+                <p>3.500</p>
             </div>
-            <div id="videos" class="aba">
-                <p>Aba de Videos</p>
+            <div class="contar">
+                Numero de empréstimos
+                <p>5.000</p>
             </div>
-            <div id="audios" class="aba">
-                <p>Aba de Audio</p>
-            </div>
-            <div id="algo" class="aba">
-                <p>Aba de imagens</p>
+            <div class="contar">
+                Numero de devoluções
+                <p>4.800</p>
             </div>
 
         </section>
