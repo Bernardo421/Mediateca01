@@ -62,7 +62,109 @@ h1,p{
     border-radius: 10px;
     border-left:solid 4px #f59e0b;
 }
+.contar a{
+    text-decoration: none;
+    color: green;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
 .contar p{
     font-size: 1.5em;
     color: var(--color-primario);
 }
+.conteudo-gestao{
+    display: none;
+    padding: 25px;
+    background: #fff;
+    margin: auto;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+.conteudo-gestao.ativo{
+    display: block;
+}
+.btn-gerenciar{
+    background-color: var(--color-boton);
+    color: var(--color-texto);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-gerenciar:hover{
+    background-color: var(--color-boton-hover);
+}
+/*Gerenciar acervos*/
+.gestao-topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.btn-adicionar{
+    background-color: var(--color-boton);
+    color: var(--color-texto);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.gestao-filtros{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.gestao-filtros input{
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+.gestao-filtros select{
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.tabela-wrapper{
+    overflow-x: auto;   /* rola de lado em ecrãs pequenos */
+}
+.tabela-gestao{
+    width: 100%;
+    border-collapse: collapse;
+}
+.tabela-gestao th{
+    text-align: left;
+    padding: 12px;
+    background: #f5f5f5;
+    font-size: 14px;
+}
+.tabela-gestao td{
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+.tabela-gestao tr:hover td{
+    background: #fafafa;
+}
+
+.etiqueta{
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+.etiqueta-verde{ background: #d4f5dd; color: #1b7a3a; }
+.etiqueta-vermelha{ background: #fbd9d9; color: #a32121; }
+.etiqueta-amarela{ background: #fff0c2; color: #8a6a00; }
+
+.btn-acao{
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+.btn-acao.editar{ background: #e3edff; color: #1a4fb3; }
+.btn-acao.remover{ background: #fbd9d9; color: #a32121; }

@@ -26,6 +26,11 @@
                 <a href="#novidades" data-filtro="video">Referências</a>
                 <a href="#novidades" data-filtro="imagens">Acervos</a>
             </div>
+
+            <form action="pesquisa.html" method="get">
+                <input type="search" name="q" class="busca" autocomplete="on" placeholder="Pesquisar...">
+                <button type="submit" class="busca-btn"><i class="ti ti-search"></i></button>
+            </form>
             <a href="biblioteca.html" class="menu-biblioteca">A minha biblioteca</a>
         </div>
 
@@ -47,6 +52,20 @@
                 <button type="button" class="etiqueta imagens" data-filtro="imagens" aria-pressed="false"><i class="ti ti-photo"></i>Imagens</button>
             </div>
         </div>
+        <div class="hero-galeria" aria-hidden="true">
+    <div class="faixa">
+        <!-- 1º conjunto -->
+        <img src="../img/imgDeLivros/livro1.jpeg" alt="">
+        <img src="../img/imgDeLivros/livro2.jpeg" alt="">
+        <img src="../img/imgDeLivros/livro3.jpeg" alt="">
+        <img src="../img/imgDeLivros/livro4.jpeg" alt="">
+        <!-- 2º conjunto: cópia exata do primeiro (necessária para o loop sem cortes) -->
+        <img src="../img/imgDeLivros/livro1.jpeg" alt="">
+        <img src="../img/imgDeLivros/livro2.jpeg" alt="">
+        <img src="../img/imgDeLivros/livro3.jpeg" alt="">
+        <img src="../img/imgDeLivros/livro4.jpeg" alt="">
+    </div>
+</div>
           
         </div>
     </div>
@@ -117,105 +136,193 @@
         </div>
 
         <div class="grelha" id="grelha">
-            <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 1]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/imgDeLivros/jj.jpg);"><span class="etiqueta livros">Livro</span>
-                      <div class="cartao-info">
-                        <strong>Jujutsu Kaisen</strong><span>Gege Akutami</span>
-                        <p>Um jovem que entra em contato com o sobrenatural e se torna um lutador contra forças maléficas.</p>
-                     </div>
-                    </div>
-                    <i class="fa-solid fa-thumbs-up fa-flip-horizontal fa-xl"></i>
-                </a>
-            </div>
-            <div class="avaliacao">
-                
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 2]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/imgDeLivros/11.jpeg);"><span class="etiqueta livros">Livro</span>
-                        <div class="cartao-info">
-                        <strong>[Título 2]</strong><span>[Autor]</span>
-                    </div>
-                    </div>
-                </a>
-            </div>
-            
-            <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="audio" data-titulo="[Título 3]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/podcast.png);"><span class="etiqueta audio">Áudio</span>
-                        <div class="cartao-info">
-                        <strong>[Título 3]</strong><span>[Autor]</span>
-                    </div></div>
-                
-                </a>
-            </div>
-            <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="video" data-titulo="[Título 4]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/videoAula.png);"><span class="etiqueta video">Vídeo</span>
-                        <div class="cartao-info">
-                        <strong>[Título 4]</strong><span>[Autor]</span>
-                    </div>
+          <article class="midia-cartao" data-tipo="livros">
+            <a href="" class="capa" style="background-image: url('../img/imgDeLivros/jj.jpg');">
+                <span class="etiqueta">Livro</span>
+                <div class="capa-infor">
+                    <strong>Livro 1</strong>
+                    <span>Autor 1</span>
+                    <p>Descrição do livro 1</p>
                 </div>
-                </a>
-            </div>
+            </a>
             <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="imagens" data-titulo="[Título 5]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/sobreImagem.png);"><span class="etiqueta imagens">Imagens</span>
-                        <div class="cartao-info">
-                    <strong>[Título 5]</strong><span>[Autor]</span>
+                <button type="button" title="gostar">
+                 <p>like</p>
+                </button>
+                <button type="button" title="guardar">
+                    <p>save</p>
+
+                </button>
+                <span title="visualizações" class="">
+                    <p>Vils</p>
+
+                </span>
+                <span title="4,0 de 5" class="estrelas">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
+            </div>
+
+          </article>
+          <article class="midia-cartao" data-tipo="livros">
+            <a href="" class="capa" style="background-image: url('../img/imgDeLivros/jj.jpg');">
+                <span class="etiqueta">Livro</span>
+                <div class="capa-infor">
+                    <strong>Livro 1</strong>
+                    <span>Autor 1</span>
+                    <p>Descrição do livro 1</p>
                 </div>
-            </div>
-                </a>
-            </div>    
-
-            <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 6]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/imgDeLivros/jj.jpg);"><span class="etiqueta livros">Livro</span>
-                        <div class="cartao-info">
-                        <strong>[Título 6]</strong><span>[Autor]</span>
-                    </div>  
-            </div>   
             </a>
+            <div class="avaliacao">
+                <button type="button" title="gostar">
+                 <p>like</p>
+                </button>
+                <button type="button" title="guardar">
+                    <p>save</p>
+
+                </button>
+                <span title="visualizações" class="">
+                    <p>Vils</p>
+
+                </span>
+                <span title="4,0 de 5" class="estrelas">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
             </div>
 
-            <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 7]" data-autor="[Autor]">
-                    <div class="capa" style=" background-image: url(../img/imgDeLivros/)"><span class="etiqueta livros">Livro</span>
-                         <div class="cartao-info">
-                        <strong>[Título 7]</strong><span>[Autor]</span>
-                        </div>
-                     </div>     
+          </article>
+           <article class="midia-cartao" data-tipo="livros">
+            <a href="" class="capa" style="background-image: url('../img/imgDeLivros/jj.jpg');">
+                <span class="etiqueta">Livro</span>
+                <div class="capa-infor">
+                    <strong>Livro 1</strong>
+                    <span>Autor 1</span>
+                    <p>Descrição do livro 1</p>
+                </div>
             </a>
+            <div class="avaliacao">
+                <button type="button" title="gostar">
+                 <p>like</p>
+                </button>
+                <button type="button" title="guardar">
+                    <p>save</p>
+
+                </button>
+                <span title="visualizações" class="">
+                    <p>Vils</p>
+
+                </span>
+                <span title="4,0 de 5" class="estrelas">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
             </div>
 
+          </article>
+          <article class="midia-cartao" data-tipo="livros">
+            <a href="" class="capa" style="background-image: url('../img/imgDeLivros/jj.jpg');">
+                <span class="etiqueta">Livro</span>
+                <div class="capa-infor">
+                    <strong>Livro 1</strong>
+                    <span>Autor 1</span>
+                    <p>Descrição do livro 1</p>
+                </div>
+            </a>
             <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 8]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/imgDeLivros/);"><span class="etiqueta livros">Livro</span>
-                        <div class="cartao-info">
-                            <strong>[Título 8]</strong><span>[Autor]</span>
-                        </div>
-                    </div>
-                </a>
+                <button type="button" title="gostar">
+                 <p>Like</p>
+                </button>
+                <button type="button" title="guardar">
+                    <p>Save</p>
+
+                </button>
+                <span title="visualizações" class="">
+                    <p>Vils</p>
+
+                </span>
+                <span title="4,0 de 5" class="estrelas">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
             </div>
 
+          </article>
+           <article class="midia-cartao" data-tipo="livros">
+            <a href="" class="capa" style="background-image: url('../img/imgDeLivros/jj.jpg');">
+                <span class="etiqueta">Livro</span>
+                <div class="capa-infor">
+                    <strong>Livro 1</strong>
+                    <span>Autor 1</span>
+                    <p>Descrição do livro 1</p>
+                </div>
+            </a>
             <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 9]" data-autor="[Autor]">
-                    <div class="capa" style="background-image: url(../img/imgDeLivros/);"><span class="etiqueta livros">Livro</span>
-                        <div class="cartao-info">
-                            <strong>[Título 9]</strong><span>[Autor]</span>
-                        </div>
-                    </div>
-                </a>
+                <button type="button" title="gostar">
+                 <p>like</p>
+                </button>
+                <button type="button" title="guardar">
+                    <p>save</p>
+
+                </button>
+                <span title="visualizações" class="">
+                    <p>Vils</p>
+
+                </span>
+                <span title="4,0 de 5" class="estrelas">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
             </div>
 
+          </article>
+          <article class="midia-cartao" data-tipo="livros">
+            <a href="" class="capa" style="background-image: url('../img/imgDeLivros/jj.jpg');">
+                <span class="etiqueta">Livro</span>
+                <div class="capa-infor">
+                    <strong>Livro 1</strong>
+                    <span>Autor 1</span>
+                    <p>Descrição do livro 1</p>
+                </div>
+            </a>
             <div class="avaliacao">
-                <a href="#" class="cartao" data-tipo="livros" data-titulo="[Título 10]" data-autor="[Autor]">
-                    <div class="capa" style=" background-image: url(../img/imgDeLivros/);"><span class="etiqueta livros">Livro</span>
-                        <div class="cartao-info">
-                            <strong>[Título 10]</strong><span>[Autor]</span>
-                        </div>
-                    </div>
-                </a>
+                <button type="button" title="gostar">
+                 <p>like</p>
+                </button>
+                <button type="button" title="guardar">
+                    <p>save</p>
+
+                </button>
+                <span title="visualizações">
+                    <p>Vils</p>
+                </span>
+                <span title="4,0 de 5" class="estrelas">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                </span>
             </div>
+
+          </article>
+
+        
         </div>    
 
         <p class="vazio" id="vazio" hidden>Nenhum resultado encontrado. Tente outra palavra ou escolha outro tipo.</p>

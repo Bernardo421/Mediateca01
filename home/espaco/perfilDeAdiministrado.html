@@ -29,27 +29,98 @@
         <div class="compoInform">
             <h1>Painel de adiministração</h1>
             <p>Acompanhe os números da mediateca e faça a gestão do site principal.</p>
+
         </div>
         <section class="section1">
             <div class="contar">
                 Numero de acervos
                 <p>1.200</p>
+                <button class="btn-gerenciar" data-section="acervos">Gerenciar</button>
             </div>
             <div class="contar">
                 Numero de utilizadores
                 <p>3.500</p>
+                <button class="btn-gerenciar" data-section="utilizadores">Gerenciar</button>
             </div>
             <div class="contar">
                 Numero de empréstimos
                 <p>5.000</p>
+                <button class="btn-gerenciar" data-section="emprestimos">Gerenciar</button>
             </div>
             <div class="contar">
                 Numero de devoluções
                 <p>4.800</p>
+                <button class="btn-gerenciar" data-section="devolucoes">Gerenciar</button>
             </div>
-
+        </section>
+        <section class="section2">
+            <div class="conteudo-gestao" id="acervos">
+                <h2>Gestão de acervos</h2>
+                <p>Gerencie os acervos da mediateca, adicione novos acervos, edite ou remova os existentes.</p>
+                <button class="adicionar-acervo">Adicionar novo acervo</button>
+                  
+                      <div class="gestao-filtros">
+                     <input type="text" placeholder="Pesquisar por título ou autor...">
+                     <option value="">Todas as categorias</option>
+                     <option>Romance</option>
+                     <option>Ciência</option>
+                    
+               </div>
+    
+    <div class="tabela-wrapper">
+        <table class="tabela-gestao">
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Categoria</th>
+                    <th>Disponíveis</th>
+                    <th>Estado</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Dom Casmurro</td>
+                    <td>Machado de Assis</td>
+                    <td>Romance</td>
+                    <td>3 / 5</td>
+                    <td><span class="etiqueta etiqueta-verde">Disponível</span></td>
+                    <td>
+                        <button class="btn-acao editar">Editar</button>
+                        <button class="btn-acao remover">Remover</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Introdução à Física</td>
+                    <td>J. Santos</td>
+                    <td>Ciência</td>
+                    <td>0 / 2</td>
+                    <td><span class="etiqueta etiqueta-vermelha">Indisponível</span></td>
+                    <td>
+                        <button class="btn-acao editar">Editar</button>
+                        <button class="btn-acao remover">Remover</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+</div>
+<div class="conteudo-gestao" id="utilizadores">
+    <h2>Gestão de utilizadores</h2>
+    <p>Gerencie os utilizadores da mediateca, adicione novos utilizadores, edite ou remova os existentes.</p>
+            </div>
+            <div class="conteudo-gestao" id="emprestimos">
+                <h2>Gestão de empréstimos</h2>
+                <p>Gerencie os empréstimos da mediateca, adicione novos empréstimos, edite ou remova os existentes.</p>
+            </div>
+            <div class="conteudo-gestao" id="devolucoes">
+                <h2>Gestão de devoluções</h2>
+                <p>Gerencie as devoluções da mediateca, adicione novas devoluções, edite ou remova as existentes.</p>
+            </div>
         </section>
     </main>
-    
+    <script src="perfilDeAdiministrado.js"></script>
 </body>
 </html>
